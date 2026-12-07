@@ -235,8 +235,8 @@ export default function Downloader() {
   return (
     <div className={styles.page}>
       <nav className={styles.nav} aria-label="Main navigation">
-        <a href="/" className={styles.wordmark}>JelleWijma</a>
-        <a href="/" className={styles.backLink}>Back to portfolio <Icon name="arrow" /></a>
+        <a href="https://jellewijma.com/" className={styles.wordmark}>JelleWijma</a>
+        <a href="https://jellewijma.com/" className={styles.backLink}>Back to portfolio <Icon name="arrow" /></a>
       </nav>
       <main className={styles.main}>
         <header className={styles.header}>
@@ -318,7 +318,7 @@ export default function Downloader() {
         </section>
         <p className={styles.footnote}>Up to 2 hours per video · 10 GB per file.<br />Download videos you own or have permission to save.</p>
       </main>
-      <footer className={styles.footer}><a href="/">jellewijma.com</a><span>Video downloader</span></footer>
+      <footer className={styles.footer}><a href="https://jellewijma.com/">jellewijma.com</a><span>Video downloader</span></footer>
     </div>
   );
 }
