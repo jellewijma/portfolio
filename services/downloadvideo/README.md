@@ -1,6 +1,6 @@
 # Video downloader
 
-`https://jellewijma.com/downloadvideo` serves a Next.js interface. Its API forwards small JSON requests to the Appa worker. Media processing and file delivery happen on Appa, so videos do not pass through a Vercel Function.
+`https://downloadvideo.jellewijma.com` serves a Next.js interface. Its API forwards small JSON requests to the Appa worker. Media processing and file delivery happen on Appa, so videos do not pass through a Vercel Function.
 
 ## Runtime
 

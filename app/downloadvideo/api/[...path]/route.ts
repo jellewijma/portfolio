@@ -25,9 +25,10 @@ async function forward(request: NextRequest, context: Context) {
     `${request.nextUrl.protocol}//${request.headers.get("host")}`,
     "https://jellewijma.com",
     "https://www.jellewijma.com",
+    "https://downloadvideo.jellewijma.com",
   ]);
   if (origin && !allowedOrigins.has(origin)) {
-    return failure("Open the downloader on jellewijma.com and try again.", 403);
+    return failure("Open downloadvideo.jellewijma.com and try again.", 403);
   }
 
   // Vercel injects a short-lived, signed token for this deployment on every request.
