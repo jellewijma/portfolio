@@ -3,6 +3,30 @@
   "framework": "nextjs",
   "redirects": [
     {
+      "source": "/downloadvideo",
+      "has": [{ "type": "host", "value": "jellewijma.com" }],
+      "destination": "https://downloadvideo.jellewijma.com/",
+      "statusCode": 307
+    },
+    {
+      "source": "/downloadvideo",
+      "has": [{ "type": "host", "value": "www.jellewijma.com" }],
+      "destination": "https://downloadvideo.jellewijma.com/",
+      "statusCode": 307
+    },
+    {
+      "source": "/play-audio",
+      "has": [{ "type": "host", "value": "jellewijma.com" }],
+      "destination": "https://zaalgeluid.jellewijma.com/play-audio",
+      "statusCode": 307
+    },
+    {
+      "source": "/play-audio",
+      "has": [{ "type": "host", "value": "www.jellewijma.com" }],
+      "destination": "https://zaalgeluid.jellewijma.com/play-audio",
+      "statusCode": 307
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
