@@ -20,6 +20,21 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Check commit attribution
+        shell: bash
+        run: |
+          # A previous Git configuration credited an unrelated account on squash merges.
+          git log --format='%H <%ae> <%ce> %(trailers:key=Co-authored-by,valueonly,separator=%x20)' HEAD |
+            awk '
+              tolower($0) ~ /<[[:space:]]*([0-9]+[+])?dot@users[.]noreply[.]github[.]com[[:space:]]*>/ {
+                print "::error::Check the author, committer and co-author emails in commit " $1
+                invalid = 1
+              }
+              END { exit invalid }
+            '
 
       - name: Set up Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
